@@ -180,7 +180,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;
   </div>
   <div class="mp-cards">
     <div class="mp-card" onclick="go('sc-zito')">
-      <div class="mp-cbg" style="background-image:url('zito.mp4')"></div>
+      <div class="mp-cbg" style="background-image:url('bunjvke nošnja.jpg')"></div>
       <div class="mp-cov"></div>
       <div class="mp-num">Ⅰ</div>
       <svg class="mp-icon" viewBox="0 0 80 140" fill="none"><line x1="40" y1="138" x2="40" y2="10" stroke="#C6A75E" stroke-width="1.2"/><ellipse cx="40" cy="16" rx="11" ry="20" stroke="#C6A75E" stroke-width="1" opacity="0.8"/><line x1="40" y1="75" x2="18" y2="50" stroke="#C6A75E" stroke-width="0.9" opacity="0.6"/><line x1="40" y1="65" x2="62" y2="40" stroke="#C6A75E" stroke-width="0.9" opacity="0.6"/><line x1="40" y1="90" x2="14" y2="68" stroke="#C6A75E" stroke-width="0.8" opacity="0.4"/><line x1="40" y1="85" x2="66" y2="63" stroke="#C6A75E" stroke-width="0.8" opacity="0.4"/></svg>
@@ -255,7 +255,6 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;
     </div>
     <div class="next-row">
       <button class="next-btn" onclick="go('sc-slamarke')" data-sr="→ Slamarke" data-en="→ Straw Craft" data-de="→ Strohkunst">→ Slamarke</button>
-      <button class="next-btn" onclick="go('sc-knjizevnice')" data-sr="→ Književnice" data-en="→ Women Writers" data-de="→ Schriftstellerinnen">→ Književnice</button>
       <button class="next-btn" onclick="go('sc-nasledje')" data-sr="→ Nasleđe" data-en="→ Heritage" data-de="→ Erbe">→ Nasleđe</button>
       <button class="next-btn" onclick="openLink('https://bunjevke.ecofeminizam.com/')">→ Bunjevke sajt</button>
     </div>
@@ -397,15 +396,15 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;
 <script>
 const DATA = {
   zito: {
-    galleries: ['bunjvke nošnja.jpg', 'zito.mp4', 'grupa2.jpeg'],
+    galleries: ['bunjvke nošnja.jpg', 'grupa2.jpeg', '19vik_1.jpg'],
     videos: [
       { label: 'Žito video', src: 'zito.mp4', local: true },
       { label: 'Bunjevke arhiva', src: 'bunejvke arhiva 1.mp4', local: true }
     ],
     ai: {
-      SR: 'Žito nije samo usev.<br>To je telo zemlje koje pamti ruke žena.<br>AI vidi zrna, ali ne oseća dodir koji ih je posejao.',
-      EN: 'Wheat is not just a crop.<br>It is the body of the earth remembering women\'s hands.<br>AI sees grains, but does not feel the touch that sowed them.',
-      DE: 'Weizen ist nicht nur eine Ernte.<br>Es ist der Körper der Erde, der sich an Frauenhände erinnert.<br>KI sieht Körner, fühlt aber nicht die Berührung, die sie säte.'
+      SR: 'Žito pamti ruke žena koje ga seju. Nestaje u arhivu, ali čeka ponovno buđenje.',
+      EN: 'Wheat remembers women's hands that sow it. Disappears in archive, awaits rebirth.',
+      DE: 'Weizen erinnert sich an Hände der Frauen, die ihn säen. Verschwindet im Archiv, wartet auf Wiedergeburt.'
     }
   },
   slamarke: {
@@ -414,9 +413,9 @@ const DATA = {
       { label: 'Nošnja i slamarke', src: 'bunejvke arhiva 1.mp4', local: true }
     ],
     ai: {
-      SR: 'Slamarka je tihi arhiv.<br>Bez imena tvorkinje, samo oblik ostaje.<br>AI rekonstruiše ruke koje su je tkale, ali ne i priču.',
-      EN: 'Straw craft is a silent archive.<br>Without the maker\'s name, only the shape remains.<br>AI reconstructs the hands that wove it, but not the story.',
-      DE: 'Strohkunst ist ein stilles Archiv.<br>Ohne den Namen der Schöpferin bleibt nur die Form.<br>KI rekonstruiert die Hände, die es webten, aber nicht die Geschichte.'
+      SR: 'Slamarke – oblik bez imena tvorkinje. Pamti ruke, ne priču.',
+      EN: 'Straw craft – shape without maker\'s name. Remembers hands, not the story.',
+      DE: 'Strohkunst – Form ohne Namen der Schöpferin. Erinnert an Hände, nicht an Geschichte.'
     }
   },
   knjizevnice: {
@@ -425,9 +424,9 @@ const DATA = {
       { label: 'Književnice i umetnice', src: 'https://www.youtube.com/embed/WU8-1lgh8L0', local: false }
     ],
     ai: {
-      SR: 'Književnica Bunjevka piše u pesku.<br>Reči nestaju sa vetrom, arhiv ih ne hvata.<br>AI pokušava da ih ponovi, ali gubi dušu.',
-      EN: 'Bunjevka writer writes in sand.<br>Words disappear with the wind, the archive does not catch them.<br>AI tries to repeat them, but loses the soul.',
-      DE: 'Bunjevka-Schriftstellerin schreibt in Sand.<br>Worte verschwinden mit dem Wind, das Archiv fängt sie nicht.<br>KI versucht sie zu wiederholen, verliert aber die Seele.'
+      SR: 'Reč Bunjevke nestaje dva puta, arhiv čuva tekst, ne glas.',
+      EN: 'Bunjevka word disappears twice, archive keeps text, not voice.',
+      DE: 'Bunjevka Wort verschwindet zweimal, Archiv bewahrt Text, nicht Stimme.'
     }
   },
   nasledje: {
@@ -437,9 +436,9 @@ const DATA = {
       { label: 'Grupa', src: 'grupa.mp4', local: true }
     ],
     ai: {
-      SR: 'Nasleđe Bunjevki nije statično.<br>To je proces nestajanja i ponovnog rađanja.<br>AI vidi fragmente, ali ne ciklus života.',
-      EN: 'Bunjevke heritage is not static.<br>It is a process of disappearing and rebirth.<br>AI sees fragments, but not the cycle of life.',
-      DE: 'Bunjevke-Erbe ist nicht statisch.<br>Es ist ein Prozess des Verschwindens und der Wiedergeburt.<br>KI sieht Fragmente, aber nicht den Lebenszyklus.'
+      SR: 'Nasleđe Bunjevki – Ana Bešlić i druge. Nestaje, čeka ponovno otkrivanje.',
+      EN: 'Bunjevke heritage – Ana Bešlić and others. Disappears, awaits rediscovery.',
+      DE: 'Bunjevke Erbe – Ana Bešlić und andere. Verschwindet, wartet auf Wiederentdeckung.'
     }
   }
 };
